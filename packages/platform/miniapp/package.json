@@ -1,6 +1,6 @@
 {
   "name": "@leafer-game/miniapp",
-  "version": "2.3.6",
+  "version": "2.4.0",
   "description": "@leafer-game/miniapp",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",
@@ -29,18 +29,18 @@
     "leaferjs"
   ],
   "dependencies": {
-    "@leafer-ui/miniapp": "2.3.6",
-    "@leafer-ui/draw": "2.3.6",
-    "@leafer-ui/core": "2.3.6",
-    "@leafer-in/robot": "2.3.6",
-    "@leafer-in/state": "2.3.6",
-    "@leafer-in/animate": "2.3.6",
-    "@leafer-in/motion-path": "2.3.6",
-    "@leafer-in/find": "2.3.6",
-    "@leafer-in/color": "2.3.6",
-    "@leafer-in/interface": "2.3.6"
+    "@leafer-ui/miniapp": "2.4.0",
+    "@leafer-ui/draw": "2.4.0",
+    "@leafer-ui/core": "2.4.0",
+    "@leafer-in/robot": "2.4.0",
+    "@leafer-in/state": "2.4.0",
+    "@leafer-in/animate": "2.4.0",
+    "@leafer-in/motion-path": "2.4.0",
+    "@leafer-in/find": "2.4.0",
+    "@leafer-in/color": "2.4.0",
+    "@leafer-in/interface": "2.4.0"
   },
   "_dependencies": {
-    "@leafer-game/partner": "2.3.6"
+    "@leafer-game/partner": "2.4.0"
   }
 }

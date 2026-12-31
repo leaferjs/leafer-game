@@ -1,6 +1,6 @@
 {
   "name": "@leafer-game/partner",
-  "version": "2.3.6",
+  "version": "2.4.0",
   "private": true,
   "description": "@leafer-game/partner",
   "author": "Chao (Leafer) Wan",
@@ -19,12 +19,12 @@
     "leaferjs"
   ],
   "dependencies": {
-    "@leafer-in/robot": "2.3.6",
-    "@leafer-in/state": "2.3.6",
-    "@leafer-in/animate": "2.3.6",
-    "@leafer-in/motion-path": "2.3.6",
-    "@leafer-in/find": "2.3.6",
-    "@leafer-in/color": "2.3.6"
+    "@leafer-in/robot": "2.4.0",
+    "@leafer-in/state": "2.4.0",
+    "@leafer-in/animate": "2.4.0",
+    "@leafer-in/motion-path": "2.4.0",
+    "@leafer-in/find": "2.4.0",
+    "@leafer-in/color": "2.4.0"
   }
 }
 
