@@ -1,6 +1,7 @@
 {
   "name": "@leafer-game/partner",
   "version": "2.3.6",
+  "private": true,
   "description": "@leafer-game/partner",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",

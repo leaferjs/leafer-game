@@ -38,7 +38,6 @@
     "leafer-ui": "2.3.6",
     "@leafer-ui/draw": "2.3.6",
     "@leafer-ui/core": "2.3.6",
-    "@leafer-game/web": "2.3.6",
     "@leafer-in/robot": "2.3.6",
     "@leafer-in/state": "2.3.6",
     "@leafer-in/animate": "2.3.6",
@@ -46,5 +45,8 @@
     "@leafer-in/find": "2.3.6",
     "@leafer-in/color": "2.3.6",
     "@leafer-in/interface": "2.3.6"
+  },
+  "_dependencies": {
+    "@leafer-game/web": "2.3.6"
   }
 }
